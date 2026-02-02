@@ -1,0 +1,86 @@
+/* Dark Theme Variables */
+:root {
+    --bg-black: #141414;
+    --bg-dark: #1f1f1f;
+    --primary-red: #e50914;
+    --text-white: #ffffff;
+    --text-gray: #b3b3b3;
+}
+
+body {
+    background-color: var(--bg-black);
+    color: var(--text-white);
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+nav {
+    background-color: black;
+    padding: 15px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { color: var(--primary-red); font-size: 24px; font-weight: bold; text-decoration: none; }
+.nav-links a { color: var(--text-white); margin-left: 15px; text-decoration: none; font-size: 14px; }
+
+/* Grid Layout for Movies */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 40px 4%;
+}
+
+.movie-card {
+    background-color: var(--bg-dark);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    position: relative;
+}
+
+.movie-card:hover { transform: scale(1.05); z-index: 10; cursor: pointer; }
+
+.movie-info { padding: 10px; }
+.movie-title { font-size: 16px; font-weight: bold; margin: 0; }
+.movie-meta { color: var(--text-gray); font-size: 12px; margin-top: 5px; display: flex; justify-content: space-between; }
+.rating { color: #46d369; font-weight: bold; } /* Netflix Green for Match %/Rating */
+
+/* Forms */
+.form-container {
+    max-width: 400px;
+    margin: 100px auto;
+    background: rgba(0,0,0,0.75);
+    padding: 60px;
+    border-radius: 4px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: #333;
+    border: none;
+    border-radius: 4px;
+}
+
+button.btn-red {
+    background-color: var(--primary-red);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Search Bar */
+#search-bar { width: 300px; margin-right: 20px; }
